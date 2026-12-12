@@ -1,6 +1,6 @@
 {
   "name": "playlists",
-  "version": "0.0.307",
+  "version": "0.0.308",
   "main": "./index.mjs",
   "type": "module",
   "author": {
